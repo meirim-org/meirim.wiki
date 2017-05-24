@@ -1,6 +1,6 @@
-# Welcome to the CitizensForCities wiki!
+=Welcome to the CitizensForCities wiki!=
 
-## רשימת מסמכי איפיון
+==רשימת מסמכי איפיון==
 
 * [[מסמך דרישות - בריף]]
 * [[איפיון תוכנה]]
